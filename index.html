@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EventAura | Discover Amazing Events</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <!-- Booking Modal -->
+<div class="booking-modal" id="bookingModal">
+    <div class="booking-box">
+
+        <span class="close-btn" id="closeBooking">&times;</span>
+
+        <h2>Book Your Event 🎉</h2>
+        <p class="booking-subtitle">
+            Fill in your details to reserve your spot.
+        </p>
+
+        <form id="bookingForm">
+
+            <label>Event Name</label>
+            <input
+                type="text"
+                id="eventName"
+                placeholder="Event Name"
+                readonly
+            >
+
+            <label>Your Name</label>
+            <input
+                type="text"
+                id="userName"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label>Email Address</label>
+            <input
+                type="email"
+                id="userEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label>Number of Tickets</label>
+            <input
+                type="number"
+                id="ticketCount"
+                min="1"
+                value="1"
+                required
+            >
+
+            <button type="submit" class="confirm-booking-btn">
+                Confirm Booking
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        <h2>EventAura</h2>
+
+    </div>
+
+    <ul class="nav-menu">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#events">Events</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+        <li><a href="#" class="login-btn">Login</a></li>
+        
+
+    </ul>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+
+            Discover Events That Create
+            Lifelong Memories
+
+        </h1>
+
+        <p>
+
+            Welcome to <strong>EventAura</strong>,
+            your one-stop destination for discovering concerts,
+            sports events, festivals, weddings, exhibitions and
+            unforgettable experiences happening around you.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#events" class="explore-btn">
+
+                Explore Events
+
+            </a>
+
+            <a href="#about" class="learn-btn">
+
+                Learn More
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="images/event.jpg"
+             alt="Event Banner">
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED EVENTS ================= -->
+
+<section class="events-section" id="events">
+
+<h2>
+
+Featured Events
+
+</h2>
+
+<p class="section-text">
+
+Explore the most popular upcoming events.
+
+</p>
+
+<div class="events-container">
+
+<div class="event-card">
+
+<img src="images/music.jpg"
+alt="Music">
+
+<h3>
+
+Music Festival
+
+</h3>
+
+<p>
+
+Experience live performances from famous artists,
+DJ nights and unforgettable entertainment.
+
+</p>
+
+<a href="#">
+
+View Details
+
+</a>
+
+</div>
+
+<div class="event-card">
+
+<img src="images/wedding.jpg"
+alt="Wedding">
+
+<h3>
+
+Wedding Expo
+
+</h3>
+
+<p>
+
+Discover premium wedding planners,
+decorators and fashion designers.
+
+</p>
+
+<a href="#">
+
+View Details
+
+</a>
+
+</div>
+
+<div class="event-card">
+
+<img src="images/sports.jpg"
+alt="Sports">
+
+<h3>
+
+Sports Championship
+
+</h3>
+
+<p>
+
+Enjoy thrilling cricket,
+football and other championship matches.
+
+</p>
+
+<a href="#">
+
+View Details
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= WHY CHOOSE EVENTAURA ================= -->
+
+<section class="features-section">
+
+    <h2>Why Choose EventAura?</h2>
+
+    <p class="section-text">
+
+        We make discovering and exploring events simple, fast and enjoyable.
+
+    </p>
+
+    <div class="features-container">
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-ticket"></i>
+
+            <h3>Easy Booking</h3>
+
+            <p>
+
+                Browse events and find everything in one place with a simple and
+                user-friendly experience.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <h3>Latest Events</h3>
+
+            <p>
+
+                Stay updated with concerts, exhibitions, college fests,
+                sports tournaments and cultural events.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Nearby Events</h3>
+
+            <p>
+
+                Discover exciting events happening around your city.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STATISTICS ================= -->
+
+<section class="stats-section">
+
+    <div class="stats-container">
+
+        <div class="stat-box">
+
+            <h2>500+</h2>
+
+            <p>Events Listed</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>50K+</h2>
+
+            <p>Happy Visitors</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>120+</h2>
+
+            <p>Event Partners</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>25+</h2>
+
+            <p>Cities Covered</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= EVENT CATEGORIES ================= -->
+
+<section class="categories-section">
+
+    <h2>Popular Categories</h2>
+
+    <p class="section-text">
+
+        Explore events from different categories.
+
+    </p>
+
+    <div class="categories-container">
+
+        <div class="category-card">
+
+            <i class="fa-solid fa-music"></i>
+
+            <h3>Music</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <i class="fa-solid fa-futbol"></i>
+
+            <h3>Sports</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <i class="fa-solid fa-ring"></i>
+
+            <h3>Wedding</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            <h3>Food</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <i class="fa-solid fa-laptop-code"></i>
+
+            <h3>Technology</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <i class="fa-solid fa-masks-theater"></i>
+
+            <h3>Entertainment</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonial-section">
+
+    <h2>What Our Visitors Say</h2>
+
+    <p class="section-text">
+
+        Here's what people love about EventAura.
+
+    </p>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <p>
+
+                "Beautiful website with an easy-to-use interface. I quickly found
+                the event I was looking for."
+
+            </p>
+
+            <h4>- Rahul Sharma</h4>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <p>
+
+                "The design is clean, modern and very attractive. Perfect for
+                discovering different events."
+
+            </p>
+
+            <h4>- Priya Verma</h4>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <p>
+
+                "EventAura helped me explore concerts and festivals in one place.
+                Great experience!"
+
+            </p>
+
+            <h4>- Aman Singh</h4>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= ABOUT ================= -->
+
+<section class="about-section" id="about">
+
+    <div class="about-image">
+
+        <img src="images/about.jpg" alt="About EventAura">
+
+    </div>
+
+    <div class="about-content">
+
+        <h2>About EventAura</h2>
+
+        <p>
+
+            EventAura is a modern event management website developed using HTML5
+            and CSS3. It helps users discover concerts, sports events, weddings,
+            exhibitions, food festivals and many other exciting events happening
+            around them.
+
+        </p>
+
+        <p>
+
+            Our aim is to provide a simple, attractive and responsive platform
+            where users can explore different categories of events with ease.
+
+        </p>
+
+        <div class="about-points">
+
+            <div>
+
+                <i class="fa-solid fa-check"></i>
+
+                Easy Navigation
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-check"></i>
+
+                Responsive Design
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-check"></i>
+
+                Clean User Interface
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-check"></i>
+
+                Attractive Event Cards
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact-section" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p class="section-text">
+
+        We'd love to hear from you.
+
+    </p>
+
+    <form class="contact-form">
+
+        <input
+            type="text"
+            placeholder="Enter Your Name"
+            required>
+
+        <input
+            type="email"
+            placeholder="Enter Your Email"
+            required>
+
+        <input
+            type="text"
+            placeholder="Subject"
+            required>
+
+        <textarea
+            rows="6"
+            placeholder="Write Your Message"
+            required></textarea>
+
+        <button type="submit">
+
+            Send Message
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-logo">
+
+            <h2>EventAura</h2>
+
+            <p>
+
+                Discover amazing events and create unforgettable memories.
+
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+
+            <a href="#events">Events</a>
+
+            <a href="#about">About</a>
+
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="footer-social">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 EventAura. All Rights Reserved.
+
+    </p>
+
+</footer>
+
+</body>
+
+</html>
