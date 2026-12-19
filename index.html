@@ -7,6 +7,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="Explore EventAura, a front-end demo featuring music festivals, wedding expos and sports events.">
     <title>EventAura | Discover Amazing Events</title>
 
     <!-- Google Font -->
@@ -46,7 +47,7 @@
             <input
                 type="text"
                 id="eventName"
-                placeholder="Event Name"
+                aria-label="Event Name" placeholder="Event Name"
                 readonly
             >
 
@@ -54,7 +55,7 @@
             <input
                 type="text"
                 id="userName"
-                placeholder="Enter your full name"
+                aria-label="Enter your full name" placeholder="Enter your full name"
                 required
             >
 
@@ -62,7 +63,7 @@
             <input
                 type="email"
                 id="userEmail"
-                placeholder="Enter your email"
+                aria-label="Enter your email" placeholder="Enter your email"
                 required
             >
 
@@ -106,7 +107,7 @@
 
         <li><a href="#contact">Contact</a></li>
 
-        <li><a href="#" class="login-btn">Login</a></li>
+        <li><a href="https://github.com/nitya276/EventAura" class="login-btn">GitHub</a></li>
         
 
     </ul>
@@ -184,7 +185,7 @@ Explore the most popular upcoming events.
 
 <div class="event-card">
 
-<img src="images/music.jpg"
+<img loading="lazy" src="images/music.jpg"
 alt="Music">
 
 <h3>
@@ -200,17 +201,16 @@ DJ nights and unforgettable entertainment.
 
 </p>
 
-<a href="#">
-
-View Details
-
-</a>
+<details>
+    <summary><span>View Details</span><span>Hide Details</span><span class="sr-only"> for Music Festival</span></summary>
+    <p><strong>Plan your visit</strong><br>Check the set times for your favourite artists, pick a meeting point with friends and look up the last ride home.</p>
+</details>
 
 </div>
 
 <div class="event-card">
 
-<img src="images/wedding.jpg"
+<img loading="lazy" src="images/wedding.jpg"
 alt="Wedding">
 
 <h3>
@@ -226,17 +226,16 @@ decorators and fashion designers.
 
 </p>
 
-<a href="#">
-
-View Details
-
-</a>
+<details>
+    <summary><span>View Details</span><span>Hide Details</span><span class="sr-only"> for Wedding Expo</span></summary>
+    <p><strong>What to bring</strong><br>Bring a shortlist of venues, your guest count and a few reference photos to compare ideas with planners and designers.</p>
+</details>
 
 </div>
 
 <div class="event-card">
 
-<img src="images/sports.jpg"
+<img loading="lazy" src="images/sports.jpg"
 alt="Sports">
 
 <h3>
@@ -252,11 +251,10 @@ football and other championship matches.
 
 </p>
 
-<a href="#">
-
-View Details
-
-</a>
+<details>
+    <summary><span>View Details</span><span>Hide Details</span><span class="sr-only"> for Sports Championship</span></summary>
+    <p><strong>Match-day checklist</strong><br>Check the fixture list, confirm the entry gate for your stand and review the stadium’s bag policy before leaving.</p>
+</details>
 
 </div>
 
@@ -329,6 +327,7 @@ View Details
 
 <section class="stats-section">
 
+    <p style="text-align:center">Sample event statistics</p>
     <div class="stats-container">
 
         <div class="stat-box">
@@ -437,7 +436,7 @@ View Details
 
 <section class="testimonial-section">
 
-    <h2>What Our Visitors Say</h2>
+    <h2>Sample Visitor Reviews</h2>
 
     <p class="section-text">
 
@@ -501,7 +500,7 @@ View Details
 
     <div class="about-image">
 
-        <img src="images/about.jpg" alt="About EventAura">
+        <img loading="lazy" src="images/about.jpg" alt="About EventAura">
 
     </div>
 
@@ -573,38 +572,39 @@ View Details
 
     <p class="section-text">
 
-        We'd love to hear from you.
+        Demo form only. Use sample details to check the fields. No message will be sent.
 
     </p>
 
-    <form class="contact-form">
+    <form class="contact-form" onsubmit="event.preventDefault(); this.querySelector('output').textContent = 'Fields checked. This demo did not send a message.'" oninput="this.querySelector('output').textContent = ''">
 
         <input
             type="text"
-            placeholder="Enter Your Name"
+            aria-label="Enter Your Name" placeholder="Enter Your Name"
             required>
 
         <input
             type="email"
-            placeholder="Enter Your Email"
+            aria-label="Enter Your Email" placeholder="Enter Your Email"
             required>
 
         <input
             type="text"
-            placeholder="Subject"
+            aria-label="Subject" placeholder="Subject"
             required>
 
         <textarea
             rows="6"
-            placeholder="Write Your Message"
+            aria-label="Write Your Message" placeholder="Write Your Message"
             required></textarea>
 
         <button type="submit">
 
-            Send Message
+            Check demo form
 
         </button>
 
+        <output aria-live="polite"></output>
     </form>
 
 </section>
@@ -643,19 +643,8 @@ View Details
 
         <div class="footer-social">
 
-            <h3>Follow Us</h3>
-
-            <div class="social-icons">
-
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-
-                <a href="#"><i class="fab fa-instagram"></i></a>
-
-                <a href="#"><i class="fab fa-twitter"></i></a>
-
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
-
-            </div>
+            <h3>Project</h3>
+            <a href="https://github.com/nitya276/EventAura" style="color:inherit;text-decoration:underline">View source on GitHub</a>
 
         </div>
 

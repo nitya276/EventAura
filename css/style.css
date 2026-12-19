@@ -299,7 +299,7 @@ section h2{
     margin-bottom:20px;
 }
 
-.event-card a{
+.event-card summary{
 
     display:inline-block;
 
@@ -316,7 +316,7 @@ section h2{
     transition:.3s;
 }
 
-.event-card a:hover{
+.event-card summary:hover{
 
     background:#ff4c4c;
 }
@@ -1338,4 +1338,28 @@ h2::after{
         transform: scale(1);
     }
 
+}
+/* Event details and keyboard navigation */
+.event-card summary { cursor: pointer; background: #ad303b; }
+.event-card summary:hover { background: #8e2530; }
+.event-card details:not([open]) summary span:nth-child(2),
+.event-card details[open] summary span:first-child { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:focus-visible { outline: 3px solid #2356aa; outline-offset: 3px; }
+.contact-form output { display: block; margin-top: 1rem; text-align: center; }
+.hero-buttons { flex-wrap: wrap; }
+.hero-content, .hero-image { min-width: 0; }
+@media (max-width: 992px) {
+    .hero { flex-direction: column; min-height: auto; gap: 2rem; text-align: center; }
+    .hero-image { width: min(100%, 32rem); }
+    .hero-content h1 { font-size: clamp(2rem, 7vw, 3rem); }
+}
+@media (max-width: 480px) {
+    .hero-buttons { flex-direction: column; }
+    .nav-menu { gap: 12px; }
+    section h2, .event-card h3 { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html, body { scroll-behavior: auto !important; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
 }
